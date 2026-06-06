@@ -4,3 +4,12 @@ node_modules/
 *.env
 dist/
 .DS_Store
+
+# Private study notes — never push to GitHub
+PROJECT_NOTES.md
+
+# Playwright MCP scratch output (snapshots/console logs)
+.playwright-mcp/
+
+# TypeScript incremental build cache
+*.tsbuildinfo

@@ -11,7 +11,7 @@ const MARQUEE_ITEMS = [
 ];
 
 const FEATURES = [
-  { n: '01', title: 'Choose a voice', body: 'Six distinct characters — Meera, Pavithra, Maitreyi, Arvind, Amol, Amartya. Every voice hand-crafted for a different conversation.' },
+  { n: '01', title: 'Choose a voice', body: 'Six distinct characters — Anushka, Manisha, Vidya, Abhilash, Karun, Hitesh. Every voice hand-crafted for a different conversation.' },
   { n: '02', title: 'Write your prompt', body: 'Describe who the agent is, how it behaves, what it knows. Plain language. No config files.' },
   { n: '03', title: 'Talk in your browser', body: 'Click the mic. Speak. Hear the response. Test and iterate without touching a phone line.' },
 ];
@@ -92,7 +92,7 @@ export default function HomePage() {
             <div style={{ width: '8px', height: '8px', borderRadius: '50%', background: '#E2DDD4' }} />
             <div style={{ width: '8px', height: '8px', borderRadius: '50%', background: '#E2DDD4' }} />
             <div style={{ width: '8px', height: '8px', borderRadius: '50%', background: '#E2DDD4' }} />
-            <span style={{ marginLeft: '0.5rem', fontSize: '0.75rem', color: '#7A7470', letterSpacing: '0.05em' }}>Support Bot · Meera · Hindi</span>
+            <span style={{ marginLeft: '0.5rem', fontSize: '0.75rem', color: '#7A7470', letterSpacing: '0.05em' }}>Support Bot · Anushka · English</span>
           </div>
           <div style={{ padding: '1.5rem', display: 'flex', flexDirection: 'column', gap: '0.875rem' }}>
             <div style={{ display: 'flex', gap: '0.75rem' }}>

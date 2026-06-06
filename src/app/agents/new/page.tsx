@@ -22,8 +22,8 @@ export default function NewAgentPage() {
   const router = useRouter();
   const [step, setStep] = useState(0);
   const [name, setName] = useState('');
-  const [voice, setVoice] = useState('meera');
-  const [language, setLanguage] = useState('hi-IN');
+  const [voice, setVoice] = useState('anushka');
+  const [language, setLanguage] = useState('en-IN');
   const [systemPrompt, setSystemPrompt] = useState('');
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState('');

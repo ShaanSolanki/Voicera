@@ -115,7 +115,7 @@ export default function TalkWidget({ agentName, voice, language, systemPrompt }:
       const chatRes = await fetch('/api/chat', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ messages: history, systemPrompt }),
+        body: JSON.stringify({ messages: history, systemPrompt, language, agentName }),
       });
       const { response, error: e2 } = await chatRes.json();
       if (e2 || !response) {

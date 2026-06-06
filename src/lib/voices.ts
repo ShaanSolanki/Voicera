@@ -1,5 +1,8 @@
 import type { Voice } from './types';
 
+// IDs MUST be valid Sarvam bulbul:v2 speaker names, otherwise Sarvam silently
+// falls back to its default (female) voice — which breaks voice gender.
+// Female: anushka, manisha, vidya, arya  |  Male: abhilash, karun, hitesh
 export const VOICES: Voice[] = [
   {
     id: 'anushka',
@@ -9,36 +12,36 @@ export const VOICES: Voice[] = [
     useCase: 'Customer Support',
   },
   {
-    id: 'priya',
-    name: 'Priya',
+    id: 'manisha',
+    name: 'Manisha',
     gender: 'Female',
     description: 'Clear & professional',
     useCase: 'Business',
   },
   {
-    id: 'kavya',
-    name: 'Kavya',
+    id: 'vidya',
+    name: 'Vidya',
     gender: 'Female',
     description: 'Friendly & energetic',
     useCase: 'Sales',
   },
   {
-    id: 'rahul',
-    name: 'Rahul',
+    id: 'abhilash',
+    name: 'Abhilash',
     gender: 'Male',
     description: 'Deep & authoritative',
     useCase: 'Announcements',
   },
   {
-    id: 'amit',
-    name: 'Amit',
+    id: 'karun',
+    name: 'Karun',
     gender: 'Male',
     description: 'Calm & reassuring',
     useCase: 'Healthcare',
   },
   {
-    id: 'aditya',
-    name: 'Aditya',
+    id: 'hitesh',
+    name: 'Hitesh',
     gender: 'Male',
     description: 'Precise & formal',
     useCase: 'Finance',
